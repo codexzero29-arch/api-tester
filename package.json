@@ -10,7 +10,7 @@
     "axios": "^1.2.1",
     "html-tag-js": "^1.1.22",
     "jszip": "^3.10.1",
-    "postcss": "^8.4.21",
+    "postcss": "^8.5.35",
     "postcss-loader": "^7.0.2",
     "raw-loader": "^4.0.2",
     "sass": "^1.57.1",
